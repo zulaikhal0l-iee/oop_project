@@ -1,0 +1,33 @@
+Fish,Goldie,Fish,2,30.0,Goldfish,Unknown,2024-06-20,Small,Twice a day
+Dog,Buddy,Dog,12,150.0,Golden Retriever,Male,2024-05-10,Loud,Large
+Cat,Milo,Cat,8,100.0,Persian,Female,2024-06-05,Completed,true
+Fish,Goldie,Fish,2,30.0,Goldfish,Unknown,2024-06-20,Small,Morning
+Hamster,Niblet,Hamster,4,25.0,Roborovski,Female,2024-06-01,Sunflower seeds,Small
+Dog,Max,Dog,10,120.0,Labrador,Male,2024-05-15,Normal,Big
+Cat,Luna,Cat,6,90.0,Siamese,Female,2024-06-12,Completed,true
+Fish,Bubbles,Fish,1,20.0,Betta,Male,2024-06-22,Small,Night
+Hamster,Peanut,Hamster,5,28.0,Campbell,Male,2024-05-30,Apple bites,Big
+Dog,Bella,Dog,14,160.0,Husky,Female,2024-05-08,Loud,Big
+Fish,Coral,Fish,3,35.0,Tetra,Female,2024-06-19,Large,Morning
+Hamster,Cocoa,Hamster,6,30.0,Winter White,Female,2024-05-28,Corn,Small
+Dog,Charlie,Dog,7,140.0,Beagle,Male,2024-05-12,Normal,Small
+Cat,Whiskers,Cat,11,105.0,Bengal,Female,2024-06-07,Completed,false
+Fish,Finley,Fish,2,22.0,Molly,Male,2024-06-21,Small,Night
+Hamster,Fuzzball,Hamster,3,26.0,Chinese,Female,2024-06-02,Cheese drops,Big
+Dog,Rocky,Dog,13,155.0,Bulldog,Male,2024-05-18,Quiet,Big
+Cat,Misty,Cat,10,95.0,Ragdoll,Female,2024-06-08,Completed,false
+Fish,Splash,Fish,1,18.0,Guppy,Unknown,2024-06-23,Small,Morning
+Hamster,Biscuit,Hamster,2,27.0,Syrian,Male,2024-06-03,Sunflower seeds,Small
+Dog,Lucky,Dog,15,130.0,Poodle,Male,2024-05-09,Loud,Small
+Cat,Snowball,Cat,7,115.0,Scottish Fold,Female,2024-06-11,Completed,false
+Fish,Nemo,Fish,4,40.0,Clownfish,Male,2024-06-18,Large,Night
+Hamster,Nugget,Hamster,4,24.0,Dwarf,Male,2024-06-04,Broccoli bits,Big
+Dog,Zoe,Dog,11,145.0,Border Collie,Female,2024-05-11,Normal,Big
+Cat,Peaches,Cat,9,102.0,Birman,Female,2024-06-09,Completed,false
+Fish,Glimmer,Fish,2,28.0,Neon Tetra,Unknown,2024-06-22,Small,Morning
+Hamster,Marshmallow,Hamster,5,29.0,Dwarf,Female,2024-05-31,Carrot nibs,Small
+Dog,Scout,Dog,6,135.0,Dalmatian,Male,2024-05-14,Quiet,Big
+Cat,Olive,Cat,8,98.0,Oriental,Female,2024-06-05,Completed,false
+Fish,Blink,Fish,1,19.0,Zebra Danio,Male,2024-06-24,Small,Night
+Hamster,Pumpkin,Hamster,3,26.0,Syrian,Female,2024-06-01,Seeds mix,Big
+Cat,Whiskers,Cat,11,105.0,Bengal,Female,2024-06-07,Completed,false
